@@ -6,7 +6,7 @@ Busco trabajo como programador junior, en la zona de Alicante o en remoto.
 
 ### Proyectos
 
-**[Urbas](https://portfolio-urbas.vercel.app)**. Reserva de pistas para urbanizaciones, con foro, panel de gestión y cobros. Next.js, TypeScript y PostgreSQL. El enlace lleva a una demo en la que se entra sin registrarse.
+**[Urbas](https://github.com/antoniogomez06/urbas)**. Reserva de pistas para urbanizaciones, con foro, panel de gestión y cobros. Next.js, TypeScript y PostgreSQL. Tiene una [demo](https://portfolio-urbas.vercel.app) en la que se entra sin registrarse.
 
 **[Asistente para vecinos](https://github.com/antoniogomez06/urbas-asistente)**. Un chat que responde sobre las normas de la comunidad citando el artículo y prepara reservas, sin poder hacerlas por su cuenta. Python, FastAPI, pgvector y modelos de lenguaje.
 
